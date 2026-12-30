@@ -1,0 +1,28 @@
+{
+  "name": "arb-atlas",
+  "version": "1.0.0",
+  "description": "Trace the origin of Flutter ARB messages and group fallback fixes by source locale",
+  "license": "MIT",
+  "author": "Abdallah Mosulhy",
+  "repository": "github:abdallah-mosulhy/arb-atlas",
+  "bin": {
+    "arb-atlas": "cli.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bundle": "node bundle.cjs"
+  },
+  "files": [
+    "atlas.js",
+    "cli.cjs",
+    "index.html",
+    "app.js",
+    "style.css",
+    "bundle.cjs",
+    "README_AR.md",
+    "sample.js"
+  ]
+}
