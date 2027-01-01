@@ -1,8 +1,12 @@
-# ARB Atlas
+# ARB Atlas · Flutter ARB translation coverage
 
 **Find the file behind a Flutter translation.** Open a set of ARB files, select a message and follow its path through regional, script, language and template files. The fix plan groups missing entries by the file that can fix them together.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#arb-atlas) · [Downloads](https://github.com/abdallah-mosulhy/arb-atlas/releases/latest) · No sign-in
+
 [Download the offline app](https://github.com/abdallah-mosulhy/arb-atlas/releases/latest/download/arb-atlas.html) · [العربية](README_AR.md) · [CLI & CI](#check-a-pull-request)
+
+[![ar_EG locale → Check inherited keys → Fallback to ar](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#arb-atlas)
 
 Open the downloaded HTML file in a modern browser. The built-in example runs immediately. No installation, account, server or API key required.
 
@@ -77,3 +81,8 @@ node bundle.cjs
 The tests include CI exit codes, duplicate keys, Arabic data, script inheritance and 81 combinations of present, absent and blank values. For bug reports, share a small synthetic example instead of private translations.
 
 [MIT License](LICENSE)
+
+## Related tools
+
+- [Webfont Gaps](https://github.com/abdallah-mosulhy/webfont-gaps) — Find translated characters that a webfont cannot display.
+- [Bidi Assert](https://github.com/abdallah-mosulhy/bidi-assert) — Check how mixed Arabic and Latin text actually reads on screen.
